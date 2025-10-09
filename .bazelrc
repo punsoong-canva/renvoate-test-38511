@@ -1,0 +1,7 @@
+# Basic Bazel configuration
+build --incompatible_disallow_empty_glob=false
+build --incompatible_disallow_legacy_py_provider=false
+build --incompatible_use_python_toolchains=false
+
+# Enable bzlmod
+common --enable_bzlmod
