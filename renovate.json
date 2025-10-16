@@ -1,5 +1,4 @@
 {
     "registryAliases": {
-        "index.docker.io": "my-docker-mirror.registry.com"
     }
 }
